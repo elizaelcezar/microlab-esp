@@ -1,0 +1,19 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+.DS_Store
+
+# Ambiente local e segredos (não versionar)
+local.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+*.idsig
